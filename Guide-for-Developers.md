@@ -25,7 +25,7 @@ Run each line in a different terminal
 
 ```
 $ ./scripts/server.sh
-$ ./scripts/file-service.s
+$ ./scripts/file-service.sh
 ```
 
 3. Start the frontend.  

@@ -13,6 +13,8 @@ Make sure you have the following set up:
 
 For more information, please follow the [Getting Started Guide](https://github.com/Texera/texera/wiki/Getting-Started) to install the required packages and obtain the codebase.
 
+Then, make sure to set up the database following the steps in [Texera's User Dashboard Guide](http://github.com/Texera/texera/wiki/Guide-for-Developers#4-user-dashboard)
+
 # 1. Starting ADMAP
 1. Build the project (may take several minutes)
 ```
